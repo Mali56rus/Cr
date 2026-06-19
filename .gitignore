@@ -1,6 +1,10 @@
 # Secrets — NEVER commit config.py
 config.py
 
+# Temp gh files
+gh_err.txt
+gh_out.txt
+
 # Python
 __pycache__/
 *.pyc
