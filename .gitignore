@@ -1,0 +1,44 @@
+# Secrets — NEVER commit config.py
+config.py
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# State / data files
+*_state.json
+*_stats.json
+*_tracker.json
+*_members.json
+*_payments.json
+*_pending.json
+payments.json
+last_update_id.txt
+trade_stats.txt
+market_signals.txt
+latest_signal.txt
+
+# Images / screenshots
+*.jpg
+*.png
+*.bmp
+
+# Text extracts
+*_text.txt
+*_output.txt
+
+# Temp / misc
+surge_cmd.txt
+site_url.txt
+tunnel_url.txt
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
